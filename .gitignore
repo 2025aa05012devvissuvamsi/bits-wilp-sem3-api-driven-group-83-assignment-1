@@ -1,0 +1,38 @@
+# docs / notes (only README goes in)
+*.md
+!README.md
+docs/
+COMMIT_PLAN.md
+*.pdf
+
+# env and secrets
+.env
+.env.*
+*.pem
+.streamlit/secrets.toml
+kaggle.json
+.aws/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# sam / build
+.aws-sam/
+
+# data and outputs
+data/
+out/
+reports/
+*.csv
+*.zip
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
